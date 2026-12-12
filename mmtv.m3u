@@ -35,3 +35,5 @@ https://mrtvott.com/cache/MRTV-HD/master.m3u8
 https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 #EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/1200px-Flag_of_Myanmar.svg.png" tvg-id=" Mrtv.mm " tvg-logo="https://i.postimg.cc/yNWdQXhF/mitv.png" group-title="Myanmar Tv" ,Mitv
 https://mrtvott.com/cache/MITV/master.m3u8
+#EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/1200px-Flag_of_Myanmar.svg.png" tvg-id=" Mrtv.mm " tvg-logo="https://i.postimg.cc/kGh9tLZQ/mrtvfarmers.png" group-title="Myanmar Tv" ,Mrtv Farmers
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
